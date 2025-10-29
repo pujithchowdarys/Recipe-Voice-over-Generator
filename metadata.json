@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Voice-over Generator",
+  "description": "Generate cooking voice-overs from recipe steps and nutritional information in multiple languages.",
+  "requestFramePermissions": []
+}
